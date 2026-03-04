@@ -13,6 +13,15 @@ The system continuously calculates the sun’s position and dynamically adjusts 
 
 Conventional fixed solar panels suffer from reduced efficiency due to changing solar angles throughout the day. This simulator models an automated tracking mechanism that maintains optimal panel alignment with solar radiation.
 
+
+Images : 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f07ada18-8980-4b77-886e-0e2cdf44d19f" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cab66772-c6d4-4b70-95c1-4b3c20754e85" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/45550bd3-b636-41d7-b48e-0c1d26b6271f" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0e50c4f7-ce0d-4893-84cc-dcf0b5499b39" />
+
+
+
 The developed system:
 
 - Tracks solar position in real time
@@ -74,11 +83,7 @@ The dual-axis tracking system shows significantly improved energy capture compar
 ---
 
 
-Images : 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f07ada18-8980-4b77-886e-0e2cdf44d19f" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cab66772-c6d4-4b70-95c1-4b3c20754e85" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/45550bd3-b636-41d7-b48e-0c1d26b6271f" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0e50c4f7-ce0d-4893-84cc-dcf0b5499b39" />
+
 
 
 
